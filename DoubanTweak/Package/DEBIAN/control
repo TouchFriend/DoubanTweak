@@ -1,6 +1,6 @@
 Package: com.touchWorld.doubanTweak
 Name: DoubanTweak
-Version: 1.1.0
+Version: 1.2.0
 Description: 去除豆瓣广告插件
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000)
